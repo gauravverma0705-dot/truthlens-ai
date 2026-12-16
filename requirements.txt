@@ -1,0 +1,8 @@
+# TruthLens AI - exact versions the model was trained and tested with.
+# (scikit-learn must match: the saved model file is version-sensitive.)
+streamlit==1.68.0
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+joblib==1.6.0
+matplotlib==3.11.2

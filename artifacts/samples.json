@@ -1,0 +1,50 @@
+[
+  {
+    "text": "The average family (is) now bringing home $4,000 less than they did just five years ago.",
+    "human_label": "true",
+    "model_says": "reliable-like",
+    "correct": true
+  },
+  {
+    "text": "\"McCain got more money from Airbus' U.S. executives than any other politician.\"",
+    "human_label": "true",
+    "model_says": "reliable-like",
+    "correct": true
+  },
+  {
+    "text": "More Americans have died from guns in the United States since 1968 than on battlefields of all the wars in American history.",
+    "human_label": "true",
+    "model_says": "reliable-like",
+    "correct": true
+  },
+  {
+    "text": "The U.S. ranks 37th in the world for health care.",
+    "human_label": "mostly-true",
+    "model_says": "misleading-like",
+    "correct": false
+  },
+  {
+    "text": "Says there is an upcoming vote to preserve benefits of Texas homestead exemption for seniors and the disabled.",
+    "human_label": "pants-fire",
+    "model_says": "misleading-like",
+    "correct": true
+  },
+  {
+    "text": "Says a Barack Obama black imposter joke got a standing ovation at San Angelo rodeo.",
+    "human_label": "barely-true",
+    "model_says": "misleading-like",
+    "correct": true
+  },
+  {
+    "text": "In this judicial race, special interest groups have demanded money from me, in exchange for endorsement and support.",
+    "human_label": "false",
+    "model_says": "misleading-like",
+    "correct": true
+  },
+  {
+    "text": "Of the roughly 15 percent of Americans who dont have health insurance, half of them made more than $50,000 a year.",
+    "human_label": "false",
+    "model_says": "reliable-like",
+    "correct": false
+  }
+]

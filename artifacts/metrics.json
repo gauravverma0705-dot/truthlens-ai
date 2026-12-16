@@ -1,0 +1,114 @@
+{
+  "trained_at_utc": "2026-12-16T17:10:26+00:00",
+  "dataset": "LIAR (official train/valid/test splits)",
+  "label_mapping": {
+    "reliable-like": [
+      "true",
+      "mostly-true"
+    ],
+    "misleading-like": [
+      "barely-true",
+      "false",
+      "pants-fire"
+    ],
+    "excluded": [
+      "half-true"
+    ],
+    "positive_class": "misleading-like"
+  },
+  "train_rows_used": 8128,
+  "train_rows_removed_for_leakage_control": 18,
+  "train_class_counts": {
+    "reliable-like": 3645,
+    "misleading-like": 4483
+  },
+  "model": {
+    "vectorizer": "TfidfVectorizer(lowercase, english stop words, ngram 1-2, max_features 50000)",
+    "classifier": "LogisticRegression(max_iter=1500, class_weight=balanced, random_state=42)",
+    "n_features": 50000
+  },
+  "validation": {
+    "n": 1036,
+    "accuracy": 0.6602316602316602,
+    "precision_misleading": 0.7315789473684211,
+    "recall_misleading": 0.676948051948052,
+    "f1_misleading": 0.7032040472175379,
+    "precision_macro": 0.6522701603794896,
+    "recall_macro": 0.6563311688311688,
+    "f1_macro": 0.652956425414638,
+    "confusion_matrix": [
+      [
+        267,
+        153
+      ],
+      [
+        199,
+        417
+      ]
+    ],
+    "class_counts": {
+      "reliable-like": 420,
+      "misleading-like": 616
+    },
+    "majority_class_accuracy": 0.5945945945945946
+  },
+  "test": {
+    "n": 1016,
+    "accuracy": 0.6112204724409449,
+    "precision_misleading": 0.6587771203155819,
+    "recall_misleading": 0.6007194244604317,
+    "f1_misleading": 0.6284101599247413,
+    "precision_macro": 0.6113139039691858,
+    "recall_macro": 0.6123162339693462,
+    "f1_macro": 0.6103867105093262,
+    "confusion_matrix": [
+      [
+        287,
+        173
+      ],
+      [
+        222,
+        334
+      ]
+    ],
+    "class_counts": {
+      "reliable-like": 460,
+      "misleading-like": 556
+    },
+    "majority_class_accuracy": 0.547244094488189
+  },
+  "top_terms_reliable_like": [
+    "percent",
+    "day",
+    "georgia",
+    "half",
+    "average",
+    "million",
+    "times",
+    "countries",
+    "months",
+    "country",
+    "highest",
+    "60",
+    "american",
+    "members",
+    "debt"
+  ],
+  "top_terms_misleading_like": [
+    "obamacare",
+    "obama",
+    "says",
+    "wisconsin",
+    "rep",
+    "medicare",
+    "plan",
+    "obamas",
+    "walker",
+    "scott walker",
+    "raise",
+    "stimulus",
+    "white",
+    "raise taxes",
+    "government"
+  ]
+}
